@@ -37,4 +37,7 @@ public class Wallet {
     @Column(nullable = false, precision = 19, scale = 2)
     @Schema(description = "Current balance in the wallet", example = "100.50")
     private BigDecimal balance = BigDecimal.ZERO;
+    
+    
+    
 }
